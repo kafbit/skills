@@ -1,6 +1,6 @@
 ---
 name: engineering-discipline
-description: Reusable software engineering working style and best practices for AI coding agents. Use for planning, designing, implementing, reviewing, or debugging any non-trivial change across any codebase. Covers plan-first execution, simplicity and scope discipline, reuse before duplicating, clean architecture defaults, safe backward-compatible migrations, comment and spec hygiene, test-layer ownership, and honest verification.
+description: Reusable software engineering working style and best practices for AI coding agents. Use for planning, designing, implementing, reviewing, or debugging any non-trivial change across any codebase. Covers plan-first execution, simplicity and scope discipline, reuse before duplicating, clean architecture defaults, safe backward-compatible migrations, comment and spec hygiene, test-layer ownership, privacy in public repositories, and honest verification.
 ---
 
 # Engineering Discipline
@@ -75,5 +75,6 @@ Once a system has real users and real data, treat every change as live productio
 
 - **Check today's date before web searches:** run `date "+%Y-%m-%d"` and include the current year when looking up library APIs or framework docs. Reject outdated API signatures.
 - **Respect hooks and history:** never pass `--no-verify` or bypass git hooks. Never force-push shared branches. Follow the repository's merge strategy and commit/PR conventions.
+- **Keep private details out of public repositories:** in a public repository, every file, commit message, pull request title and body, review and comment is public. Never write host names, IP addresses, internal domains or URLs, user names, home paths, customer, team or project names other than the publisher's, tokens or keys. Use generic values in examples, tests, docs and plans: `my-box`, `example.com`, `/home/me`, `my-project`, `Acme`. Describe a feature by the general case it serves, not by one team's setup. A review checks the diff, the commit messages and the pull request text for these details.
 - **Keep files focused:** split files that accumulate multiple responsibilities before they become hard to read or exceed repository budgets.
 - **Report honestly:** list the exact checks you ran and their real results. If something failed, was skipped, or remains incomplete, state it explicitly. A false green costs more than a red.
