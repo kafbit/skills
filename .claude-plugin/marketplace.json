@@ -1,0 +1,25 @@
+{
+  "name": "kafbit-skills",
+  "owner": {
+    "name": "Kafbit"
+  },
+  "metadata": {
+    "description": "Reusable engineering discipline and code cleanup skills for AI coding agents"
+  },
+  "plugins": [
+    {
+      "name": "engineering-discipline",
+      "description": "Reusable software engineering working style for AI agents: plan-first loop, simplicity and scope discipline, clean architecture defaults, safe backward-compatible migrations, comment and spec hygiene, test-layer ownership, and honest verification.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/engineering-discipline"]
+    },
+    {
+      "name": "deslop",
+      "description": "Strip AI-generated code slop and perform surgical, behavior-preserving simplification on a branch diff or target module before code review.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/deslop"]
+    }
+  ]
+}
