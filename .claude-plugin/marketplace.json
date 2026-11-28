@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "engineering-discipline",
-      "description": "Reusable software engineering working style for AI agents: plan-first loop, simplicity and scope discipline, clean architecture defaults, safe backward-compatible migrations, comment and spec hygiene, test-layer ownership, and honest verification.",
+      "description": "Reusable software engineering working style for AI agents: plan-first loop, simplicity and scope discipline, clean architecture defaults, safe backward-compatible migrations, comment and spec hygiene, test-layer ownership, privacy in public repositories, and honest verification.",
       "source": "./",
       "strict": false,
       "skills": ["./skills/engineering-discipline"]
